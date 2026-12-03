@@ -155,9 +155,37 @@ Cada execução roda numa sessão nova, sem memória da conversa. Roteiro:
 4. Fazer os passos 2 e 3 (importar no vidIQ pelo link raw de `fila/<arquivo>` e publicar) com a legenda do `.txt` sem a linha `APROVADO`.
 5. **Publicar só um vídeo por execução.**
 6. Com `git mv`, mover o `.mp4` e o `.txt` para `publicados/`, adicionar a linha no `log.md`, commit e push. Se o push for recusado por mudança no remoto, rodar `git pull --rebase origin main` e tentar de novo uma vez.
-7. Mandar um resumo curto para o Helton (português, sem travessão): o que foi publicado, o link e quantos ainda estão na fila.
+7. **Conferência por um agente separado.** Abrir um subagente (ferramenta Agent) que não viu a publicação e pedir que ele confira, sem publicar nada:
+   - com `vidiq_instagram_my_post_analytics` (`platformAccountId` 30506241475645031, `platformPostIds` = o `mediaId` do post): o post existe, `media_product_type` é `REELS`, `is_shared_to_feed` é `false` (ou seja, saiu como Reel de teste e não foi para o feed) e a legenda é igual ao `.txt` sem a linha `APROVADO`;
+   - num clone novo do repositório: o vídeo saiu de `fila/`, está em `publicados/` e tem a linha no `log.md`;
+   - não houve post duplicado (o mesmo arquivo não aparece duas vezes no `log.md`).
+   O subagente devolve "OK" ou a lista de problemas. Se algo der errado, avisar o Helton. Não apagar nem republicar nada por conta própria.
+8. Mandar um resumo curto para o Helton (português, sem travessão): o que foi publicado, o link, o resultado da conferência e quantos ainda estão na fila.
 
-Se não houver nada aprovado na fila, não publicar nada e só avisar que a fila acabou. Se o vidIQ der erro, não tentar de novo, não mover o arquivo e avisar o Helton com a mensagem de erro.
+Se não houver nada aprovado na fila, não publicar nada e só avisar que a fila acabou.
+
+## Organização da pasta do Mac (POSTADOS)
+
+A pasta do Mac guarda os originais. Para não misturar o que já saiu com o que ainda vai sair:
+
+```
+INSTAGRAM AUTONOMO/          (no Mac)
+├── CLAUDE.md
+├── REELS TESTE/             originais que AINDA NÃO foram publicados
+│   └── <subpastas>
+└── POSTADOS/                originais que JÁ foram publicados, com as mesmas subpastas
+    └── <subpastas>
+```
+
+- O arquivo `mapa_mac.tsv` do repositório liga cada nome da fila (`001_...mp4`) ao caminho original dentro de `REELS TESTE/` (ex.: `Reels por cenario/Reel 1.1 - Fundo marrom.mp4`).
+- Existe uma tarefa agendada separada, **"Instagram autônomo: organizar pasta do Mac"**, que roda **no Mac** (precisa dele ligado, com o app do Claude aberto) cerca de 20 minutos depois de cada horário de post: 9h16, 12h05 e 18h05.
+- Roteiro dessa tarefa:
+  1. Clonar o repositório (`add_repo`, leitura basta) e ler o `log.md` e o `mapa_mac.tsv`.
+  2. Para cada arquivo que está no `log.md`, achar o caminho original no mapa. Se ele ainda estiver em `REELS TESTE/`, mover (com `mv`, sem apagar nada) para `POSTADOS/` na mesma subpasta, criando a subpasta se precisar.
+  3. Nunca mover um vídeo que não está no `log.md`. Nunca apagar arquivos.
+  4. Mandar um resumo curto: quantos foram movidos e quantos ainda estão em `REELS TESTE/`.
+- É seguro se o Mac estiver desligado: a publicação não depende dele, e na próxima vez que a tarefa rodar com o Mac ligado ela move tudo o que ficou pendente.
+- No shell do Mac (`device_bash`), a pasta conectada aparece num caminho de sessão, não em `/Users/...`. Encontrar com `find / -maxdepth 4 -type d -name "INSTAGRAM AUTONOMO" 2>/dev/null`. Se o vidIQ der erro, não tentar de novo, não mover o arquivo e avisar o Helton com a mensagem de erro.
 
 ## Campanha atual: dress preview da Dani
 
@@ -172,4 +200,5 @@ Se não houver nada aprovado na fila, não publicar nada e só avisar que a fila
 
 - 02/12/2026: repositório criado (começou privado e virou público para o vidIQ conseguir importar), primeiro vídeo enviado por git e publicado como Reel de teste com liberação automática por desempenho e sem selo de IA.
 - 02/12/2026: 47 Reels do dress preview da Dani colocados na fila com legendas aprovadas; criadas as 3 tarefas agendadas diárias (8h56, 11h45, 17h45).
+- 02/12/2026: adicionada a conferência por agente separado depois de cada post, a pasta `POSTADOS` no Mac (o "Reel mesclado 1" já foi movido para lá) e a tarefa que organiza a pasta do Mac.
 - Observação: o agendamento nativo do vidIQ (`vidiq_social_post_draft_create`) **não** aceita Reel de teste. Por isso o agendamento é feito com tarefas agendadas que chamam `vidiq_instagram_publish_reel` na hora.

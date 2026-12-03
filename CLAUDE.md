@@ -1,0 +1,151 @@
+# Instagram Autônomo
+
+Instruções para qualquer Claude que for operar este projeto. Leia tudo antes de agir.
+
+## O que é
+
+Fluxo para publicar **Reels de teste** (Trial Reels) no Instagram do Helton Martins de forma automática:
+
+1. O vídeo entra neste repositório público do GitHub.
+2. O vidIQ importa o vídeo pelo link "raw" do GitHub.
+3. O vidIQ publica no Instagram como Reel de teste.
+
+Reel de teste = aparece primeiro só para quem **não** segue a conta. Se for bem, o Instagram libera para os seguidores.
+
+O primeiro post feito por esse fluxo foi em 02/12/2026: `Reel_mesclado_1.mp4`, dress preview da Dani (última prova do vestido e da maquiagem antes do casamento). Link: https://www.instagram.com/reel/DgeBTpqp66f/
+
+## Dados fixos
+
+| Item | Valor |
+|---|---|
+| Dono | Helton Martins, fotógrafo de casamento e retrato (Cuiabá, fuso America/Cuiaba, UTC-4) |
+| Idioma | Português do Brasil |
+| Repositório | `hmartins136-alt/instagram-autonomo` (público, branch `main`) |
+| URL do repositório | https://github.com/hmartins136-alt/instagram-autonomo |
+| Link raw de um arquivo | `https://raw.githubusercontent.com/hmartins136-alt/instagram-autonomo/main/<CAMINHO_DO_ARQUIVO>` |
+| Conta do Instagram | `@souheltonmartins` |
+| `platformAccountId` no vidIQ | `30506241475645031` |
+| Pasta local no Mac | `/Users/heltonmartins/Desktop/INSTAGRAM AUTONOMO` |
+
+## Configuração padrão do Reel
+
+Use sempre estes valores, a menos que o Helton diga outra coisa:
+
+- **Tipo:** Reel de teste (`trialParams.graduationStrategy = "SS_PERFORMANCE"`, ou seja, o Instagram libera para os seguidores automaticamente se o desempenho for bom).
+- **Selo de IA:** não (`isAiGenerated = false`). Não dá para mudar depois.
+- **Legenda:** sempre aprovada pelo Helton antes de publicar (ver regras abaixo).
+
+## Passo a passo
+
+### 1. Subir o vídeo para o repositório
+
+O `gh` do ambiente de nuvem **não** está autenticado (o token `GH_TOKEN` é inválido). O jeito que funciona:
+
+1. Chamar a ferramenta `add_repo` com `owner: hmartins136-alt`, `repo: instagram-autonomo`, `access: push`.
+2. Clonar: `git clone --depth 1 https://github.com/hmartins136-alt/instagram-autonomo /home/claude/instagram-autonomo` (seguir as instruções que o `add_repo` devolver, inclusive a checagem `find . -maxdepth 1 -name '*:*'` antes do clone).
+3. Copiar o vídeo para a pasta certa (ver "Organização das pastas").
+4. Commit e push:
+   ```bash
+   git -C /home/claude/instagram-autonomo add <arquivos>
+   git -C /home/claude/instagram-autonomo -c user.name="hmartins136-alt" -c user.email="hmartins136-alt@users.noreply.github.com" commit -m "Adiciona <nome do vídeo>"
+   git -C /home/claude/instagram-autonomo -c push.negotiate=true push origin main
+   ```
+   Termine a mensagem de commit com as linhas de atribuição que o sistema pedir na sessão.
+
+Alternativa pelo navegador (Claude in Chrome, logado na conta `hmartins136-alt`): funciona para criar repositório e mudar configurações, mas o envio de arquivo pelo navegador é limitado a cerca de 3,8 MB por vez. Para vídeo, use o git.
+
+Limites:
+- O GitHub recusa arquivos acima de 100 MB via git e avisa acima de 50 MB. Se o vídeo for maior, comprima com ffmpeg (`-c:v libx264 -preset veryfast -crf 23 -c:a aac`) ou peça um link direto ao Helton.
+- Nomes de arquivo: só letras, números, `-` e `_`. Sem espaço e sem acento (ex.: `dress-preview-dani.mp4`).
+
+### 2. Importar o vídeo no vidIQ
+
+1. `vidiq_social_account_list` com `platform: INSTAGRAM`. Confirmar que `@souheltonmartins` aparece com `canPublish: true`. Se `canPublish` for `false` ou a conexão tiver expirado, **parar** e avisar o Helton para reconectar (`vidiq_social_account_connect`, plataforma INSTAGRAM, modo oauth).
+2. `vidiq_video_upload` com `url` = link raw do vídeo no GitHub e um `title`. Ele devolve `uploadId` e `videoUrl` (link assinado do vidIQ). Se vier `status` diferente de `ready`, chamar de novo com o `uploadId` até ficar pronto.
+
+O link raw do GitHub funciona porque o repositório é **público**. Se um dia ele virar privado, esse passo quebra.
+
+### 3. Publicar o Reel de teste
+
+1. `vidiq_instagram_publish_reel` com:
+   - `platformAccountId: "30506241475645031"`
+   - `videoUrl`: o `videoUrl` do passo anterior (não o link do GitHub)
+   - `caption`: a legenda aprovada, exatamente como foi aprovada
+   - `trialParams: {"graduationStrategy": "SS_PERFORMANCE"}`
+   - `isAiGenerated: false`
+2. A resposta traz `containerId` e `status: IN_PROGRESS`. Esperar uns 10 a 15 segundos e chamar de novo **só** com `platformAccountId` e `containerId`. Repetir até `status: PUBLISHED`. No primeiro post, levou duas checagens (cerca de 25 segundos).
+3. Se a resposta vier com `mcpJobId` em vez de `containerId`, consultar `vidiq_job_poll` até a mensagem dizer que o vídeo está pronto, e então chamar o publish com `mcpJobId` e o mesmo `platformAccountId`.
+4. Quando sair `PUBLISHED`, guardar o `permalink` e registrar no log (ver abaixo).
+5. Em caso de erro: **não** tentar de novo automaticamente e **não** criar outro container. Registrar o erro e avisar o Helton.
+
+Requisitos do Instagram: vídeo entre 3 segundos e 15 minutos, MP4 ou MOV. O vidIQ converte formatos incompatíveis sozinho.
+
+## Regras da legenda
+
+A legenda é escrita na voz do Helton:
+
+- Português do Brasil, pessoal e conversado. Nada de texto polido demais ou com cara de modelo pronto.
+- Direta. Nada muito doce ou floreado.
+- **Nunca usar travessão (—).** Ele acha artificial.
+- Curta: uma frase de abertura sobre o momento, uma ou duas frases de contexto, um fechamento simples, e de 3 a 5 hashtags.
+- Não restringir a comunicação a fotografia de família. Ele fotografa casamento, retrato, família e moda.
+- Se for marcar a cliente, só com o @ que o Helton informar. Nunca adivinhar.
+
+Exemplo aprovado (primeiro post):
+
+```
+Última prova do vestido e da make da Dani antes do grande dia.
+
+É nessa hora que tudo começa a ficar real. O vestido ajustado, a maquiagem definida e aquela ansiedade boa de quem sabe que a próxima vez já é no casamento.
+
+Que bom que eu pude registrar esse momento com ela.
+
+#dresspreview #provadovestido #noiva2026 #casamento #fotografodecasamento
+```
+
+**Aprovação:** nada vai para o Instagram sem o Helton aprovar o vídeo e a legenda exata. Numa conversa ao vivo, mostrar a legenda e esperar o "pode publicar". Numa execução agendada, só publicar vídeos que estejam na fila com um arquivo de legenda aprovado (ver abaixo).
+
+## Organização das pastas (para os posts agendados)
+
+Proposta de estrutura, igual no repositório e na pasta do Mac:
+
+```
+INSTAGRAM AUTONOMO/
+├── CLAUDE.md            este arquivo
+├── fila/                vídeos esperando publicação
+│   ├── dress-preview-dani.mp4
+│   └── dress-preview-dani.txt
+├── publicados/          vídeos já postados (movidos depois do post)
+└── log.md               histórico de tudo que foi publicado
+```
+
+Regras da fila:
+
+- Cada vídeo em `fila/` precisa de um `.txt` com **o mesmo nome**.
+- A primeira linha do `.txt` deve ser exatamente `APROVADO`. Da segunda linha em diante vem a legenda, exatamente como vai ao ar.
+- Vídeo sem `.txt`, ou com `.txt` sem `APROVADO` na primeira linha, **não** é publicado. Na execução agendada, registrar no log que ficou parado e por quê.
+- Publicar um vídeo por execução, o mais antigo primeiro (ordem do nome do arquivo ou da data do commit), a menos que o Helton defina outra quantidade.
+- Depois de publicar, mover o vídeo e o `.txt` para `publicados/`, adicionar uma linha no `log.md`, fazer commit e push.
+
+Formato de cada linha do `log.md`:
+
+```
+- AAAA-MM-DD HH:MM (Cuiabá) | arquivo.mp4 | Reel de teste | <permalink> | <resumo de uma linha>
+```
+
+## Execução agendada
+
+A tarefa agendada roda numa sessão nova, sem memória desta conversa. Ela deve:
+
+1. Chamar `add_repo` (push) e clonar o repositório, como no passo 1.
+2. Ler este `CLAUDE.md`.
+3. Olhar `fila/` e escolher o próximo vídeo aprovado.
+4. Fazer os passos 2 e 3 (importar no vidIQ e publicar).
+5. Mover para `publicados/`, atualizar o `log.md`, commit e push.
+6. Mandar um resumo curto para o Helton: o que foi publicado, o link, e o que ficou parado na fila.
+
+Se não houver nada aprovado na fila, não publicar nada e só avisar.
+
+## Histórico
+
+- 02/12/2026: repositório criado (começou privado e virou público para o vidIQ conseguir importar), primeiro vídeo enviado por git e publicado como Reel de teste com liberação automática por desempenho e sem selo de IA.

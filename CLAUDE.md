@@ -107,7 +107,7 @@ Que bom que eu pude registrar esse momento com ela.
 
 ## Organização das pastas (para os posts agendados)
 
-Proposta de estrutura, igual no repositório e na pasta do Mac:
+Estrutura em uso no repositório (a pasta do Mac guarda os originais e este CLAUDE.md):
 
 ```
 INSTAGRAM AUTONOMO/
@@ -135,17 +135,39 @@ Formato de cada linha do `log.md`:
 
 ## Execução agendada
 
-A tarefa agendada roda numa sessão nova, sem memória desta conversa. Ela deve:
+Existem **3 tarefas agendadas por dia**, todas com o mesmo roteiro, em horário de Cuiabá:
 
-1. Chamar `add_repo` (push) e clonar o repositório, como no passo 1.
+| Tarefa | Horário |
+|---|---|
+| Instagram autônomo: Reel de teste manhã | 8h56 (o Helton pediu 9h; poucos minutos antes para evitar fila de servidor) |
+| Instagram autônomo: Reel de teste almoço | 11h45 |
+| Instagram autônomo: Reel de teste tarde | 17h45 |
+
+Por que esses horários: dados do vidIQ (`online_followers`, 04/11 a 01/12/2026) mostram os seguidores mais online perto das 12h (pico, cerca de 1.900) e entre 17h e 19h, com a manhã logo atrás. Postar um pouco antes do pico. Observação: os dados do Meta vêm em horário do Pacífico; Cuiabá = Pacífico + 4h.
+
+Cada execução roda numa sessão nova, sem memória da conversa. Roteiro:
+
+1. Chamar `add_repo` (push) e clonar o repositório, como no passo 1. Se o clone já existir, rodar `git -C /home/claude/instagram-autonomo pull --rebase origin main`.
 2. Ler este `CLAUDE.md`.
-3. Olhar `fila/` e escolher o próximo vídeo aprovado.
-4. Fazer os passos 2 e 3 (importar no vidIQ e publicar).
-5. Mover para `publicados/`, atualizar o `log.md`, commit e push.
-6. Mandar um resumo curto para o Helton: o que foi publicado, o link, e o que ficou parado na fila.
+3. Olhar `fila/` e pegar o **primeiro** `.mp4` em ordem de nome cujo `.txt` comece com `APROVADO`. Conferir no `log.md` que esse arquivo ainda não foi publicado (proteção contra post duplicado). Se já estiver no log, só mover para `publicados/` e pegar o próximo.
+4. Fazer os passos 2 e 3 (importar no vidIQ pelo link raw de `fila/<arquivo>` e publicar) com a legenda do `.txt` sem a linha `APROVADO`.
+5. **Publicar só um vídeo por execução.**
+6. Com `git mv`, mover o `.mp4` e o `.txt` para `publicados/`, adicionar a linha no `log.md`, commit e push. Se o push for recusado por mudança no remoto, rodar `git pull --rebase origin main` e tentar de novo uma vez.
+7. Mandar um resumo curto para o Helton (português, sem travessão): o que foi publicado, o link e quantos ainda estão na fila.
 
-Se não houver nada aprovado na fila, não publicar nada e só avisar.
+Se não houver nada aprovado na fila, não publicar nada e só avisar que a fila acabou. Se o vidIQ der erro, não tentar de novo, não mover o arquivo e avisar o Helton com a mensagem de erro.
+
+## Campanha atual: dress preview da Dani
+
+- 47 Reels (de 5 subpastas da pasta `REELS TESTE` do Mac), numerados de `001` a `047` em `fila/`, intercalando os modelos para não repetir o mesmo tipo seguido.
+- Calendário: de quinta 03/12/2026 às 9h até sexta 18/12/2026 às 11h45, 3 por dia.
+- Legendas: 47 variações aprovadas pelo Helton em 02/12/2026, já gravadas nos `.txt` com `APROVADO`.
+- **Não marcar a Dani** nem nenhum outro perfil. Só o perfil do Helton.
+- O que é dress preview (contexto para novas legendas): a última prova do vestido e da maquiagem antes do casamento. A noiva tira um dia só pra ela, se vê pronta antes do grande dia, sem a pressão do casamento, e esse momento vira um ensaio leve e bonito.
+- Quando a fila acabar, as tarefas agendadas continuam rodando e só avisam que não há nada. O Helton decide se pausa ou se coloca uma nova campanha na fila.
 
 ## Histórico
 
 - 02/12/2026: repositório criado (começou privado e virou público para o vidIQ conseguir importar), primeiro vídeo enviado por git e publicado como Reel de teste com liberação automática por desempenho e sem selo de IA.
+- 02/12/2026: 47 Reels do dress preview da Dani colocados na fila com legendas aprovadas; criadas as 3 tarefas agendadas diárias (8h56, 11h45, 17h45).
+- Observação: o agendamento nativo do vidIQ (`vidiq_social_post_draft_create`) **não** aceita Reel de teste. Por isso o agendamento é feito com tarefas agendadas que chamam `vidiq_instagram_publish_reel` na hora.

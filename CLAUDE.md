@@ -178,7 +178,7 @@ INSTAGRAM AUTONOMO/          (no Mac)
 ```
 
 - O arquivo `mapa_mac.tsv` do repositório liga cada nome da fila (`001_...mp4`) ao caminho original dentro de `REELS TESTE/` (ex.: `Reels por cenario/Reel 1.1 - Fundo marrom.mp4`).
-- Existe uma tarefa agendada separada, **"Instagram autônomo: organizar pasta do Mac"**, que roda **no Mac** (precisa dele ligado, com o app do Claude aberto) cerca de 20 minutos depois de cada horário de post: 9h16, 12h05 e 18h05.
+- Existe uma tarefa agendada separada, **"Instagram autônomo: organizar pasta do Mac"**, (`trig_017Yjue64YWPuHUADi3sUvC7`), que roda **no Mac** (precisa dele ligado, com o app do Claude aberto) depois de cada horário de post: 9h16, 12h16 e 18h16.
 - Roteiro dessa tarefa:
   1. Clonar o repositório (`add_repo`, leitura basta) e ler o `log.md` e o `mapa_mac.tsv`.
   2. Para cada arquivo que está no `log.md`, achar o caminho original no mapa. Se ele ainda estiver em `REELS TESTE/`, mover (com `mv`, sem apagar nada) para `POSTADOS/` na mesma subpasta, criando a subpasta se precisar.

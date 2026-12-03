@@ -4,3 +4,5 @@
 - 2026-12-03 08:59 (Cuiabá) | 001_reel-aleatorio-01.mp4 | Reel de teste | https://www.instagram.com/reel/DgfLxKrvKJz/ | Dress preview da Dani: o que é a última prova e o dia só dela (mediaId 18156116005559513)
 - 2026-12-03 11:47 (Cuiabá) | 002_modelo-1-versao-01.mp4 | Reel de teste | https://www.instagram.com/reel/DgffA5bAIsD/ | Dress preview da Dani: a primeira vez que ela se viu inteira como noiva (mediaId 18122066941801405)
 - 2026-12-03 17:47 (Cuiabá) | 003_modelo-2-versao-01.mp4 | Reel de teste | https://www.instagram.com/reel/DggIMLEopn_/ | Dress preview da Dani: sem pressa, tempo de se olhar e sentir o vestido (mediaId 18039038450852162)
+- 2026-12-03 18:00 (Cuiabá) | evento-silhueta-telao.mp4 | Reel de teste | https://www.instagram.com/reel/DggJoh0B5by/ | Evento: silhueta contra o telão e fotos em preto e branco, pedido ao vivo pelo Helton (mediaId 18144203404712704)
+- 2026-12-03 18:00 (Cuiabá) | evento-preto-e-branco.mp4 | Reel de teste | https://www.instagram.com/reel/DggJsP-yuEH/ | Evento: preto e branco realçando os detalhes, pedido ao vivo pelo Helton (mediaId 18123863711072787)

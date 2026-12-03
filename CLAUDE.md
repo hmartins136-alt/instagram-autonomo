@@ -139,9 +139,11 @@ Existem **3 tarefas agendadas por dia**, todas com o mesmo roteiro, em horário 
 
 | Tarefa | Horário |
 |---|---|
-| Instagram autônomo: Reel de teste manhã | 8h56 (o Helton pediu 9h; poucos minutos antes para evitar fila de servidor) |
-| Instagram autônomo: Reel de teste almoço | 11h45 |
-| Instagram autônomo: Reel de teste tarde | 17h45 |
+| Instagram autônomo: Reel de teste manhã (`trig_0147RRBPJpu16FBsjjiCDbgA`) | 8h56 (o Helton pediu 9h; poucos minutos antes para evitar fila de servidor) |
+| Instagram autônomo: Reel de teste almoço (`trig_017rSfMLR8cUbY2otegcJy4E`) | 11h45 |
+| Instagram autônomo: Reel de teste tarde (`trig_0163Qt925dBbZhwPj1nRAyn2`) | 17h45 |
+
+As tarefas rodam na nuvem (não precisam do Mac ligado). Para pausar, mudar horário ou apagar, use `list_triggers`, `update_trigger` ou `delete_trigger` com esses IDs.
 
 Por que esses horários: dados do vidIQ (`online_followers`, 04/11 a 01/12/2026) mostram os seguidores mais online perto das 12h (pico, cerca de 1.900) e entre 17h e 19h, com a manhã logo atrás. Postar um pouco antes do pico. Observação: os dados do Meta vêm em horário do Pacífico; Cuiabá = Pacífico + 4h.
 

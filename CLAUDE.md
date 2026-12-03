@@ -196,9 +196,49 @@ INSTAGRAM AUTONOMO/          (no Mac)
 - O que é dress preview (contexto para novas legendas): a última prova do vestido e da maquiagem antes do casamento. A noiva tira um dia só pra ela, se vê pronta antes do grande dia, sem a pressão do casamento, e esse momento vira um ensaio leve e bonito.
 - Quando a fila acabar, as tarefas agendadas continuam rodando e só avisam que não há nada. O Helton decide se pausa ou se coloca uma nova campanha na fila.
 
+## TikTok e YouTube Shorts (mesma campanha)
+
+Contas conectadas no vidIQ:
+
+| Plataforma | Conta | `platformAccountId` |
+|---|---|---|
+| TikTok | helton martins | `_000Zr3ZZI7t1wVg9Ud7vvOeXnEOxGZWFTeY` |
+| YouTube | Helton Martins (@hmartins136) | `UCKBmVbfcDx0QIDcVdTuFhXQ` |
+
+Escolhas do Helton (02/12/2026): TikTok **público**, **comentários liberados**, **confirmação de uso de música aceita**, sem selo de IA. YouTube: sobe privado e fica **público no horário agendado**. Os vídeos já estão na biblioteca do vidIQ; os `uploadId` de cada um estão em `youtube_fila.json`.
+
+### Hashtags (TikTok e YouTube)
+
+Legenda aprovada + 6 a 8 hashtags extras, girando em 3 grupos para não repetir sempre as mesmas. Objetivo: alcançar noivas que procuram fotógrafo.
+- Busca por noivas: #vestidodenoiva #noivas2026 #noivasdobrasil #bridetobe #noivas
+- Inglês: #weddingdress #bride #wedding #bridal #weddinginspiration
+- Contratação: #fotografodecasamento #weddingphotographer #fotografiadecasamento #weddingphotography
+- Local: #casamentocuiaba #noivascuiaba #casamentoemcuiaba
+
+YouTube: título = primeira frase da legenda (até ~70 caracteres) + " | Dress preview" se precisar + " #shorts". Descrição = legenda + "Helton Martins, fotógrafo de casamento e retrato. Para orçamento, chama no Instagram @souheltonmartins." + hashtags + #shorts. Tags de busca: dress preview, prova do vestido, vestido de noiva, noiva, casamento, fotógrafo de casamento, fotografia de casamento, wedding dress, bride, wedding photographer, ensaio de noiva, noivas 2026, casamento Cuiabá, Helton Martins.
+
+### TikTok: 3 por dia, já agendado no vidIQ
+
+Os 47 foram agendados de uma vez no próprio vidIQ (`vidiq_social_post_draft_create` + `vidiq_social_post_publish`), às 9h, 11h45 e 17h45, de 03/12 a 18/12. O vidIQ publica sozinho; **não existe tarefa agendada para o TikTok**. Lista completa em `tiktok_agenda.md`. Para conferir: `vidiq_social_post_list` com `platforms: ["TIKTOK"]`.
+
+### YouTube Shorts: 2 por dia, com tarefa diária
+
+- O Helton pediu **no máximo 2 Shorts por dia** (medo de a conta cair). Horários: 11h45 e 17h45. Calendário planejado: 03/12 a 26/12 (campo `publicar_em` em `youtube_fila.json`).
+- **Limite do vidIQ (plano gratuito): 3 envios por dia para o YouTube**, contados na hora em que se agenda (o vídeo sobe na hora, privado, e o YouTube torna público no horário). O contador zera à meia-noite do Pacífico (4h ou 5h em Cuiabá). Por isso não dá para agendar tudo de uma vez.
+- Tarefa agendada **"YouTube Shorts: agendar os do dia"** (`trig_01P4mmqL5At58NKgEWsEzrEZ`) roda todo dia às **7h10** (Cuiabá), na nuvem. Roteiro:
+  1. Clonar o repositório (`add_repo`, push) e ler `youtube_fila.json` e `youtube_log.md`.
+  2. Pegar os **2 próximos** itens da fila (ordem de `n`) que ainda **não** aparecem no `youtube_log.md`.
+  3. Para cada um: `vidiq_social_post_draft_create` com `media: [{"type":"video","id": uploadId}]` e um destino YOUTUBE (`platformAccountId` acima, `title`, `text` = descrição, `tags`, `privacyStatus: "public"`, `publishAt` = `publicar_em`). Se `publicar_em` já passou, usar o próximo horário livre (11h45 ou 17h45) de hoje ou amanhã, sem colocar dois no mesmo horário. Depois `vidiq_social_post_publish` com o `postId` e a `revision`. O Helton já aprovou todos os itens da fila.
+  4. Se o `uploadId` não for aceito, importar de novo com `vidiq_video_upload` pelo link raw do arquivo (em `fila/` ou `publicados/`) e usar o novo id.
+  5. Conferir com `vidiq_social_post_status` até o destino ficar `completed` e anotar o link no `youtube_log.md` (mesmo formato das linhas já existentes). Commit e push.
+  6. Se o vidIQ disser que o limite diário acabou, parar e avisar. Nunca enviar mais de 2 por execução.
+  7. Mandar resumo curto ao Helton (português, sem travessão).
+- Já enviados em 02/12: n=1, 2 e 3 (ver `youtube_log.md`). A tarefa fica sempre um dia à frente.
+
 ## Histórico
 
 - 02/12/2026: repositório criado (começou privado e virou público para o vidIQ conseguir importar), primeiro vídeo enviado por git e publicado como Reel de teste com liberação automática por desempenho e sem selo de IA.
 - 02/12/2026: 47 Reels do dress preview da Dani colocados na fila com legendas aprovadas; criadas as 3 tarefas agendadas diárias (8h56, 11h45, 17h45).
 - 02/12/2026: adicionada a conferência por agente separado depois de cada post, a pasta `POSTADOS` no Mac (o "Reel mesclado 1" já foi movido para lá) e a tarefa que organiza a pasta do Mac.
+- 02/12/2026: TikTok e YouTube conectados no vidIQ. 47 posts agendados no TikTok (3/dia). YouTube: 3 primeiros Shorts enviados e tarefa diária criada para os demais (2/dia).
 - Observação: o agendamento nativo do vidIQ (`vidiq_social_post_draft_create`) **não** aceita Reel de teste. Por isso o agendamento é feito com tarefas agendadas que chamam `vidiq_instagram_publish_reel` na hora.

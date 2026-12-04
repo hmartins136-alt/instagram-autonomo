@@ -6,3 +6,4 @@
 - 2026-12-03 17:47 (Cuiabá) | 003_modelo-2-versao-01.mp4 | Reel de teste | https://www.instagram.com/reel/DggIMLEopn_/ | Dress preview da Dani: sem pressa, tempo de se olhar e sentir o vestido (mediaId 18039038450852162)
 - 2026-12-03 18:00 (Cuiabá) | evento-silhueta-telao.mp4 | Reel de teste | https://www.instagram.com/reel/DggJoh0B5by/ | Evento: silhueta contra o telão e fotos em preto e branco, pedido ao vivo pelo Helton (mediaId 18144203404712704)
 - 2026-12-03 18:00 (Cuiabá) | evento-preto-e-branco.mp4 | Reel de teste | https://www.instagram.com/reel/DggJsP-yuEH/ | Evento: preto e branco realçando os detalhes, pedido ao vivo pelo Helton (mediaId 18123863711072787)
+- 2026-12-04 08:57 (Cuiabá) | 004_reel-1-1-fundo-marrom.mp4 | Reel de teste | https://www.instagram.com/reel/DghwX2MN3Th/ | Dress preview da Dani: fundo marrom, luz suave, a última prova antes do casamento (mediaId 18081613181759461)

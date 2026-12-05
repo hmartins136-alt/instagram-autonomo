@@ -9,3 +9,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-03 07:12 (Cuiabá) | n=5 | 005_reel-mesclado-2.mp4 | público em 2026-12-05 11:45 | https://www.youtube.com/watch?v=aXNUs1B8kn0 | postId b2fe1355-bb91-4f30-9d8d-9c0e60b7e870
 - 2026-12-04 07:12 (Cuiabá) | n=6 | 006_reel-aleatorio-02.mp4 | público em 2026-12-05 17:45 | https://www.youtube.com/watch?v=7PFY7twYy6c | postId 7e441a45-1afc-45e0-8620-0e59893d2320
 - 2026-12-04 07:12 (Cuiabá) | n=7 | 007_modelo-1-versao-02.mp4 | público em 2026-12-06 11:45 | https://www.youtube.com/watch?v=aBHC_hDOCh4 | postId a2c31d4c-5d4d-46b3-85d5-dbd95b5817f0
+- 2026-12-05 07:12 (Cuiabá) | n=8 | 008_modelo-2-versao-02.mp4 | público em 2026-12-06 17:45 | https://www.youtube.com/watch?v=3E4XwUMzoLM | postId 34b287e3-4d7f-4411-a6a8-c2323166efca
+- 2026-12-05 07:12 (Cuiabá) | n=9 | 009_reel-aleatorio-03.mp4 | público em 2026-12-07 11:45 | https://www.youtube.com/watch?v=Bajb9c2FETc | postId e61bd116-b433-4f2d-b501-19f8579ee39e

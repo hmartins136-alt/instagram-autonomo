@@ -14,3 +14,4 @@
 - 2026-12-05 17:47 (Cuiabá) | 009_reel-aleatorio-03.mp4 | Reel de teste | https://www.instagram.com/reel/DglRvuBIkE7/ | Dress preview da Dani: a prova da maquiagem, quando tudo conversa (mediaId 18408298348206930)
 - 2026-12-06 08:58 (Cuiabá) | 010_reel-1-2-fundo-marrom.mp4 | Reel de teste | https://www.instagram.com/reel/Dgm5_gJhJRn/ | Dress preview da Dani: um dia livre, só dela, antes da correria do casamento (mediaId 18138425665672122)
 - 2026-12-06 11:47 (Cuiabá) | 011_reel-mesclado-3.mp4 | Reel de teste | https://www.instagram.com/reel/DgnNYxMy8e0/ | Dress preview da Dani: no casamento quase não sobra tempo, no dress preview é o dia inteiro dela (mediaId 18489049708115007)
+- 2026-12-06 17:46 (Cuiabá) | 012_reel-aleatorio-04.mp4 | Reel de teste | https://www.instagram.com/reel/Dgn2hxwgvQK/ | Dress preview da Dani: o que só aparece quando ninguém está com pressa (mediaId 17884569081549254)

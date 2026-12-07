@@ -17,3 +17,4 @@
 - 2026-12-06 17:46 (Cuiabá) | 012_reel-aleatorio-04.mp4 | Reel de teste | https://www.instagram.com/reel/Dgn2hxwgvQK/ | Dress preview da Dani: o que só aparece quando ninguém está com pressa (mediaId 17884569081549254)
 - 2026-12-07 08:58 (Cuiabá) | 013_modelo-1-versao-03.mp4 | Reel de teste | https://www.instagram.com/reel/Dgpeyk9okFF/ | Dress preview da Dani: última prova, agora é real (mediaId 18123067873785937)
 - 2026-12-07 11:47 (Cuiabá) | 014_modelo-2-versao-03.mp4 | Reel de teste | https://www.instagram.com/reel/DgpyKrFS2IS/ | Dress preview da Dani: a Dani se vendo noiva pela primeira vez (mediaId 18138976144707674)
+- 2026-12-07 17:46 (Cuiabá) | 015_reel-aleatorio-05.mp4 | Reel de teste | https://www.instagram.com/reel/DgqbUf2BjSC/ | Dress preview da Dani: dica para noivas guardarem um dia para o dress preview (mediaId 18006506076043498)

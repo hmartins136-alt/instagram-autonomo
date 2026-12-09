@@ -22,3 +22,4 @@
 - 2026-12-08 11:46 (Cuiabá) | 017_modelo-2-versao-04.mp4 | Reel de teste | https://www.instagram.com/reel/DgsW7nkh58y/ | Dress preview da Dani: só ela, o vestido e o espelho (mediaId 18044416442841632)
 - 2026-12-08 17:47 (Cuiabá) | 018_reel-1-3-fundo-marrom.mp4 | Reel de teste | https://www.instagram.com/reel/DgtAG3rtcMn/ | Dress preview da Dani: fundo marrom e a calma que o dia pedia (mediaId 18138439381674653)
 - 2026-12-09 08:58 (Cuiabá) | 019_reel-aleatorio-06.mp4 | Reel de teste | https://www.instagram.com/reel/DguocQkMwAl/ | Dress preview da Dani: a última prova que virou ensaio (mediaId 18133621543881982)
+- 2026-12-09 11:46 (Cuiabá) | 020_reel-mesclado-4.mp4 | Reel de teste | https://www.instagram.com/reel/Dgu7s99hA6o/ | Dress preview da Dani: ver a noiva pronta antes do casamento muda tudo (mediaId 18141554992643399)

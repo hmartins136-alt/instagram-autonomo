@@ -25,3 +25,4 @@
 - 2026-12-09 11:46 (Cuiabá) | 020_reel-mesclado-4.mp4 | Reel de teste | https://www.instagram.com/reel/Dgu7s99hA6o/ | Dress preview da Dani: ver a noiva pronta antes do casamento muda tudo (mediaId 18141554992643399)
 - 2026-12-09 17:46 (Cuiabá) | 021_modelo-1-versao-05.mp4 | Reel de teste | https://www.instagram.com/reel/Dgvk57DxEbh/ | Dress preview da Dani: a última prova antes do sim (mediaId 18134892151696025)
 - 2026-12-10 08:57 (Cuiabá) | 022_modelo-2-versao-05.mp4 | Reel de teste | https://www.instagram.com/reel/DgxNJCWJLvP/ | Dress preview da Dani: pressão zero, ela livre e pronta (mediaId 18145491997619946)
+- 2026-12-10 11:46 (Cuiabá) | 023_reel-aleatorio-07.mp4 | Reel de teste | https://www.instagram.com/reel/DgxghGeJaJn/ | Dress preview da Dani: um dos ensaios mais leves (mediaId 18115495721616772)

@@ -26,3 +26,4 @@
 - 2026-12-09 17:46 (Cuiabá) | 021_modelo-1-versao-05.mp4 | Reel de teste | https://www.instagram.com/reel/Dgvk57DxEbh/ | Dress preview da Dani: a última prova antes do sim (mediaId 18134892151696025)
 - 2026-12-10 08:57 (Cuiabá) | 022_modelo-2-versao-05.mp4 | Reel de teste | https://www.instagram.com/reel/DgxNJCWJLvP/ | Dress preview da Dani: pressão zero, ela livre e pronta (mediaId 18145491997619946)
 - 2026-12-10 11:46 (Cuiabá) | 023_reel-aleatorio-07.mp4 | Reel de teste | https://www.instagram.com/reel/DgxghGeJaJn/ | Dress preview da Dani: um dos ensaios mais leves (mediaId 18115495721616772)
+- 2026-12-10 17:46 (Cuiabá) | 024_reel-2-1-corredor-e-parede.mp4 | Reel de teste | https://www.instagram.com/reel/DgyJr3PzV-c/ | Dress preview da Dani: corredor e parede clara, pronta antes da hora (mediaId 18349988806254122)

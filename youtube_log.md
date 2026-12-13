@@ -25,3 +25,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-11 07:11 (Cuiabá) | n=21 | 021_modelo-1-versao-05.mp4 | público em 2026-12-13 11:45 | https://www.youtube.com/watch?v=XMIbYniMELg | postId b2226baf-df33-467d-adb2-8b2a6e946937
 - 2026-12-12 07:11 (Cuiabá) | n=22 | 022_modelo-2-versao-05.mp4 | público em 2026-12-13 17:45 | https://www.youtube.com/watch?v=V_1jRmhXuYY | postId 28e70075-16fb-40c8-90bf-8d37a6242b97
 - 2026-12-12 07:11 (Cuiabá) | n=23 | 023_reel-aleatorio-07.mp4 | público em 2026-12-14 11:45 | https://www.youtube.com/watch?v=1d19aFkqjjo | postId 5e2abcef-98ca-408e-8121-100a96de7ba7
+- 2026-12-13 07:11 (Cuiabá) | n=24 | 024_reel-2-1-corredor-e-parede.mp4 | público em 2026-12-14 17:45 | https://www.youtube.com/watch?v=QgWhY_Gn93c | postId 067effad-d315-4dc7-848c-fd7e1c1def90
+- 2026-12-13 07:11 (Cuiabá) | n=25 | 025_reel-aleatorio-08.mp4 | público em 2026-12-15 11:45 | https://www.youtube.com/watch?v=dCdBGBQfvOc | postId 3d36f5c7-7d9f-4fdc-973d-5940de957ba8

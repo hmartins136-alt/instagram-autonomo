@@ -44,3 +44,4 @@
 - 2026-12-15 17:47 (Cuiabá) | 039_reel-aleatorio-12.mp4 | Reel de teste | https://www.instagram.com/reel/Dg_BtJ7OARw/ | Dress preview da Dani: chega no casamento sabendo como vai estar (mediaId 18357596110282844)
 - 2026-12-16 08:59 (Cuiabá) | 040_modelo-1-versao-09.mp4 | Reel de teste | https://www.instagram.com/reel/DhAqFNDBDGX/ | Dress preview da Dani: nenhum convidado esperando, só a Dani (mediaId 18172157368489874)
 - 2026-12-16 11:48 (Cuiabá) | 041_modelo-2-versao-09.mp4 | Reel de teste | https://www.instagram.com/reel/DhA9eqMBkJ-/ | Dress preview da Dani: prova do vestido, prova da make e um ensaio no meio (mediaId 17972356116231762)
+- 2026-12-17 17:47 (Cuiabá) | 042_reel-aleatorio-13.mp4 | Reel de teste | https://www.instagram.com/reel/DhELVCRo0LL/ | Dress preview da Dani: ela já se sentia noiva, nesse dia se viu noiva (mediaId 18130366030922047)

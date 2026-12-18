@@ -47,3 +47,4 @@
 - 2026-12-17 17:47 (Cuiabá) | 042_reel-aleatorio-13.mp4 | Reel de teste | https://www.instagram.com/reel/DhELVCRo0LL/ | Dress preview da Dani: ela já se sentia noiva, nesse dia se viu noiva (mediaId 18130366030922047)
 - 2026-12-18 08:59 (Cuiabá) | 043_reel-mesclado-7.mp4 | Reel de teste | https://www.instagram.com/reel/DhFznGGTCk3/ | Dress preview da Dani: o dia que ninguém lembra de fotografar (mediaId 18155516455552627)
 - 2026-12-18 11:49 (Cuiabá) | 044_reel-3-1-estudio-branco.mp4 | Reel de teste | https://www.instagram.com/reel/DhGHCsWhp1v/ | Dress preview da Dani: estúdio branco, vestido branco e a Dani no centro de tudo (mediaId 18023783951959174)
+- 2026-12-18 17:48 (Cuiabá) | 045_modelo-1-versao-10.mp4 | Reel de teste | https://www.instagram.com/reel/DhGwKr9BuQ-/ | Dress preview da Dani: se olhar no espelho e pensar, é isso (mediaId 17971629318221614)

@@ -190,12 +190,12 @@ INSTAGRAM AUTONOMO/          (no Mac)
 ## Campanha atual: cortes do podcast Bora Produzir (desde 19/12/2026)
 
 - 20 cortes da entrevista do Helton no quadro Bora Produzir (Pedro Neto, TV Mato Grosso, programa Bora MT), numerados de `048` a `067` em `fila/`, com temas intercalados (casamento, posicionamento, história de vida, equipamento). Legendas aprovadas pelo Helton em 19/12/2026, já nos `.txt` com `APROVADO`.
-- **Ritmo desta campanha: 1 Reel de teste por dia**, no horário do almoço (11h45). Em 19/12/2026 as tarefas da manhã (`trig_0147RRBPJpu16FBsjjiCDbgA`) e da tarde (`trig_0163Qt925dBbZhwPj1nRAyn2`) foram PAUSADAS (enabled false). Só a do almoço (`trig_017rSfMLR8cUbY2otegcJy4E`) continua rodando. Para voltar a 3 por dia, reabilitar as duas com `update_trigger`.
+- **Instagram: mesmo ritmo de sempre, 3 Reels de teste por dia** (8h56, 11h45 e 17h45). O Helton confirmou em 19/12/2026 que mantém as 3 tarefas agendadas como estão. Com 20 cortes na fila, a campanha dura cerca de 7 dias no Instagram.
 - Antes dos cortes do podcast ainda saem os 2 últimos do dress preview (`046` e `047`), um por dia.
 - Originais no Mac: `INSTAGRAM AUTONOMO/PODCAST/CORTES/` (nomes "Reel NN - título.mp4"). **Não estão no `mapa_mac.tsv` de propósito**: a tarefa que organiza a pasta do Mac não deve movê-los; se um arquivo do log não estiver no mapa, é desta campanha, só ignorar sem anotar pendência.
 - TikTok: os 20 agendados direto no vidIQ, 1 por dia às 11h45, de 19/12/2026 a 07/01/2027 (lista em `tiktok_agenda.md`). Configuração do Helton: público, comentários liberados, música confirmada, sem selo de IA.
 - YouTube Shorts: fila estendida com n=48 a 67 em `youtube_fila.json`, **1 por dia às 11h45 a partir de 26/12/2026** (depois que a fila do dress preview acaba em 25/12). A tarefa diária das 7h10 continua agendando até 2 itens por execução; como os `publicar_em` do podcast são 1 por dia, a publicação sai 1 por dia mesmo que o envio adiante dias.
-- Threads: o Helton pediu os mesmos 20 no Threads. A conta ainda não está conectada no vidIQ. Quando conectar (`vidiq_social_account_connect`, plataforma THREADS, oauth), agendar os 20 com `vidiq_social_post_draft_create` (destino THREADS, mesmo texto do TikTok sem as hashtags em excesso), 1 por dia às 11h45, a partir do dia seguinte à conexão.
+- Threads: conta `souheltonmartins` conectada no vidIQ em 19/12/2026 (`platformAccountId` `30726002926987630`). Os 20 cortes agendados direto no vidIQ, 1 por dia às 11h45, de 20/12/2026 a 08/01/2027, com o texto da legenda sem hashtags (limite de 500 caracteres) e um topicTag por post. Lista em `threads_agenda.md`. Para conferir: `vidiq_social_post_list` com platforms ["THREADS"].
 - Crédito em todas as legendas: "Do papo com Pedro Neto no quadro Bora Produzir, programa Bora MT."
 
 ## Campanha anterior: dress preview da Dani

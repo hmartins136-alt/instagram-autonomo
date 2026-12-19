@@ -37,3 +37,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-17 07:11 (Cuiabá) | n=33 | 033_reel-aleatorio-10.mp4 | público em 2026-12-19 11:45 | https://www.youtube.com/watch?v=XNqdJfDqkGE | postId 7134f3d6-15be-4f95-9975-11c62ca0fbcf
 - 2026-12-18 07:22 (Cuiabá) | n=34 | 034_reel-mesclado-6.mp4 | público em 2026-12-19 17:45 | https://www.youtube.com/watch?v=wwaSZwwtEyE | postId 2c4cd85f-1964-4e92-a611-88c532c58094
 - 2026-12-18 07:22 (Cuiabá) | n=35 | 035_reel-aleatorio-11.mp4 | público em 2026-12-20 11:45 | https://www.youtube.com/watch?v=NGJGqkWsoSo | postId bdc079e1-7d56-4874-9151-2bc199f81d67
+- 2026-12-19 07:12 (Cuiabá) | n=36 | 036_modelo-1-versao-08.mp4 | público em 2026-12-20 17:45 | https://www.youtube.com/watch?v=FyGZP_BcdGU | postId ef709e78-957e-4384-9542-b7d3028afd72
+- 2026-12-19 07:12 (Cuiabá) | n=37 | 037_modelo-2-versao-08.mp4 | público em 2026-12-21 11:45 | https://www.youtube.com/watch?v=1Kbr5C7RJXs | postId cd317474-c3fe-4081-9901-3a6e9539fe58

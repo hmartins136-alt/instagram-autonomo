@@ -50,3 +50,4 @@
 - 2026-12-18 17:48 (Cuiabá) | 045_modelo-1-versao-10.mp4 | Reel de teste | https://www.instagram.com/reel/DhGwKr9BuQ-/ | Dress preview da Dani: se olhar no espelho e pensar, é isso (mediaId 17971629318221614)
 - 2026-12-19 08:58 (Cuiabá) | 046_modelo-2-versao-10.mp4 | Reel de teste | https://www.instagram.com/reel/DhIYYZvMR1t/ | Dress preview da Dani: um momento só dela antes do casamento, sem pressão e sem plateia (mediaId 17962936932295546)
 - 2026-12-19 11:49 (Cuiabá) | 047_reel-aleatorio-14.mp4 | Reel de teste | https://www.instagram.com/reel/DhIr6szhfmA/ | Dress preview da Dani: último Reel da campanha, um dia inteiro só dela antes do casamento (mediaId 18062445716810290)
+- 2026-12-19 17:48 (Cuiabá) | 048_podcast-quem-e-helton.mp4 | Reel de teste | https://www.instagram.com/reel/DhJU-rPhueH/ | Podcast Bora Produzir: quem é o Helton, retratista que fotografa para a pessoa e não para o ego (mediaId 18495646279115424)

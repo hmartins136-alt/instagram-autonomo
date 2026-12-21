@@ -55,3 +55,4 @@
 - 2026-12-20 11:50 (Cuiabá) | 050_podcast-o-querer.mp4 | Reel de teste | https://www.instagram.com/reel/DhLQoloJMZE/ | Podcast Bora Produzir: discordei do Pedro, tudo se aprende menos o querer (mediaId 18113896607204300)
 - 2026-12-20 17:47 (Cuiabá) | 051_podcast-nao-e-sobre-voce.mp4 | Reel de teste | https://www.instagram.com/reel/DhL5uPRJ1-L/ | Podcast Bora Produzir: o músico vive do aplauso, o fotógrafo não, a foto é sobre o outro (mediaId 18101380403406393)
 - 2026-12-21 08:58 (Cuiabá) | 052_podcast-portao-da-escola.mp4 | Reel de teste | https://www.instagram.com/reel/DhNh6i1NO7I/ | Podcast Bora Produzir: de vigilante escolar e músico a fotógrafo, a mudança que começou na pandemia (mediaId 17964356682272726)
+- 2026-12-21 11:51 (Cuiabá) | 053_podcast-quem-tem-dois-tem-um.mp4 | Reel de teste | https://www.instagram.com/reel/DhN1fzlgnVb/ | Podcast Bora Produzir: quem tem dois tem um, redundância de equipamento para garantir a entrega (mediaId 17913613689671414)

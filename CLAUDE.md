@@ -198,6 +198,14 @@ INSTAGRAM AUTONOMO/          (no Mac)
 - Threads: conta `souheltonmartins` conectada no vidIQ em 19/12/2026 (`platformAccountId` `30726002926987630`). Os 20 cortes agendados direto no vidIQ, 1 por dia às 11h45, de 20/12/2026 a 08/01/2027, com o texto da legenda sem hashtags (limite de 500 caracteres) e um topicTag por post. Lista em `threads_agenda.md`. Para conferir: `vidiq_social_post_list` com platforms ["THREADS"].
 - Crédito em todas as legendas: "Do papo com Pedro Neto no quadro Bora Produzir, programa Bora MT."
 
+## Cortes do podcast refeitos (24/12/2026)
+
+- Os 20 cortes antigos (048 a 067) tinham a voz fora de sincronia com o vídeo. O Helton mandou o podcast inteiro (`POD ELTIN.mp4`, 4K, no Mac em `Downloads/podcast/`) e os cortes foram refeitos a partir dele, com vídeo e áudio cortados juntos, os mesmos trechos e as mesmas pausas tiradas dos antigos, legenda no padrão Magic Lab (Montserrat na linha do peito). O Helton aprovou o padrão em 24/12/2026.
+- Na fila eles se chamam `v2_048_...mp4` a `v2_067_...mp4`, com as mesmas legendas aprovadas. Os antigos 061 a 067 saíram da fila sem ser publicados.
+- Instagram: os 13 Reels de teste antigos (048 a 060) ficam no ar, por escolha do Helton. Os 20 novos saem na ordem, 3 por dia, a partir de 26/12/2026 às 8h56.
+- TikTok e Threads: os antigos já publicados (TikTok 048 a 052, Threads 048 a 051) devem ser apagados; os 20 novos saem 1 por dia às 11h45, de 26/12/2026 a 14/01/2027.
+- YouTube: os podcasts nunca tinham ido ao ar; a fila (`youtube_fila.json`) usa os vídeos novos.
+
 ## Campanha anterior: dress preview da Dani
 
 - 47 Reels (de 5 subpastas da pasta `REELS TESTE` do Mac), numerados de `001` a `047` em `fila/`, intercalando os modelos para não repetir o mesmo tipo seguido.

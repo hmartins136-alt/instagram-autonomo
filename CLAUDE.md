@@ -204,7 +204,7 @@ INSTAGRAM AUTONOMO/          (no Mac)
 - Na fila eles se chamam `v2_048_...mp4` a `v2_067_...mp4`, com as mesmas legendas aprovadas. Os antigos 061 a 067 saíram da fila sem ser publicados.
 - Instagram: os 13 Reels de teste antigos (048 a 060) ficam no ar, por escolha do Helton. Os 20 novos saem na ordem, 3 por dia, a partir de 26/12/2026 às 8h56.
 - TikTok e Threads: os antigos já publicados (TikTok 048 a 052, Threads 048 a 051) devem ser apagados; os 20 novos saem 1 por dia às 11h45, de 26/12/2026 a 14/01/2027.
-- YouTube: os podcasts nunca tinham ido ao ar; a fila (`youtube_fila.json`) usa os vídeos novos.
+- YouTube: os podcasts nunca tinham ido ao ar; a fila (`youtube_fila.json`) usa os vídeos novos: 048 em 26/12 às 17h45 (o 047 do dress preview fica às 11h45) e 049 a 067 de 27/12 a 14/01, 1 por dia às 11h45.
 
 ## Campanha anterior: dress preview da Dani
 

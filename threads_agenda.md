@@ -22,3 +22,28 @@ Conta souheltonmartins (platformAccountId 30726002926987630). O vidIQ publica so
 - n=065 | postId a3bc57da-3334-4037-86e3-22239dad023e | 2027-01-06 11:45 (Cuiabá)
 - n=066 | postId 0b8646f3-0697-430f-ba1f-0ef7ab2834ca | 2027-01-07 11:45 (Cuiabá)
 - n=067 | postId fd9fecf7-8a9d-4290-b4ba-f22fd0132013 | 2027-01-08 11:45 (Cuiabá)
+
+# Cortes do podcast refeitos (agendados em 24/12/2026, 1 por dia às 11h45)
+
+Os cortes antigos tinham a voz fora de sincronia. A agenda acima foi cancelada; os já publicados (Threads 048 a 051) devem ser apagados. Esta é a agenda que vale, com os vídeos novos (v2_).
+
+- n=48 | postId 748c56ae-932d-4094-9682-d0a5479de813 | v2_048... | 2026-12-26 11:45 (Cuiabá)
+- n=49 | postId d3f7f617-4ca5-4732-8f41-ee1c24e602d4 | v2_049... | 2026-12-27 11:45 (Cuiabá)
+- n=50 | postId 0ce5dae6-2d80-463f-87bb-dff66fcc78e6 | v2_050... | 2026-12-28 11:45 (Cuiabá)
+- n=51 | postId 0ff289fc-2dc1-49b0-9f5e-5bedfea08292 | v2_051... | 2026-12-29 11:45 (Cuiabá)
+- n=52 | postId 0c87138e-48c2-4139-aac1-6171b035b050 | v2_052... | 2026-12-30 11:45 (Cuiabá)
+- n=53 | postId 6de0a76f-65ab-488f-98ec-35d0a13e8324 | v2_053... | 2026-12-31 11:45 (Cuiabá)
+- n=54 | postId 81d3243f-667f-4381-81a5-c15a773d7916 | v2_054... | 2027-01-01 11:45 (Cuiabá)
+- n=55 | postId 9bbf02f4-6c39-4f96-9624-766148207c3d | v2_055... | 2027-01-02 11:45 (Cuiabá)
+- n=56 | postId 876d4930-6753-4600-b30d-6faab5a1cba0 | v2_056... | 2027-01-03 11:45 (Cuiabá)
+- n=57 | postId 2cc2b627-06ea-4b64-ae61-1175c96f1811 | v2_057... | 2027-01-04 11:45 (Cuiabá)
+- n=58 | postId caaa1c71-84ea-4a12-9afe-48264eba0007 | v2_058... | 2027-01-05 11:45 (Cuiabá)
+- n=59 | postId 58d52aca-100c-42c8-98ec-f6afe9462813 | v2_059... | 2027-01-06 11:45 (Cuiabá)
+- n=60 | postId ea045748-a3aa-4e7d-bb8b-3c9047e1e6d9 | v2_060... | 2027-01-07 11:45 (Cuiabá)
+- n=61 | postId df326374-9920-439d-82e6-2111e21a5714 | v2_061... | 2027-01-08 11:45 (Cuiabá)
+- n=62 | postId 57c10e5b-8385-4345-abf9-4e53c1fba75d | v2_062... | 2027-01-09 11:45 (Cuiabá)
+- n=63 | postId a674feb2-6fa6-49f5-8b15-2f6518d67fde | v2_063... | 2027-01-10 11:45 (Cuiabá)
+- n=64 | postId 379ac52e-70bc-415d-870b-cdd8eaee5400 | v2_064... | 2027-01-11 11:45 (Cuiabá)
+- n=65 | postId a3bc57da-3334-4037-86e3-22239dad023e | v2_065... | 2027-01-12 11:45 (Cuiabá)
+- n=66 | postId 0b8646f3-0697-430f-ba1f-0ef7ab2834ca | v2_066... | 2027-01-13 11:45 (Cuiabá)
+- n=67 | postId fd9fecf7-8a9d-4290-b4ba-f22fd0132013 | v2_067... | 2027-01-14 11:45 (Cuiabá)

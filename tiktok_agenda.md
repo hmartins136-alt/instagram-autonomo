@@ -72,3 +72,28 @@ Os 47 vídeos foram agendados direto no vidIQ em 02/12/2026 (conta TikTok "helto
 - n=65 | postId 6294be45-20cd-4aba-9468-89822dede8e9 | 065_podcast-honro-quem-me-honrou.mp4 | 2027-01-05 11:45 (Cuiabá)
 - n=66 | postId 85cc3b41-cebf-4732-8606-599a13bdb2d9 | 066_podcast-tecnica-no-youtube.mp4 | 2027-01-06 11:45 (Cuiabá)
 - n=67 | postId 6ee9f92d-feb6-4a46-b1d7-6cc8f4399bff | 067_podcast-me-encontra-no-instagram.mp4 | 2027-01-07 11:45 (Cuiabá)
+
+# Cortes do podcast refeitos (agendados em 24/12/2026, 1 por dia às 11h45)
+
+Os cortes antigos tinham a voz fora de sincronia. A agenda acima foi cancelada; os já publicados (TikTok 048 a 052) devem ser apagados. Esta é a agenda que vale, com os vídeos novos (v2_).
+
+- n=48 | postId d5261ff5-70f7-401d-907b-3b54397a42a4 | v2_048... | 2026-12-26 11:45 (Cuiabá)
+- n=49 | postId 53e17c04-07f8-4378-98e0-5d7a73ddcef4 | v2_049... | 2026-12-27 11:45 (Cuiabá)
+- n=50 | postId a9d06d09-937a-4f1a-b2f3-4b15590fe567 | v2_050... | 2026-12-28 11:45 (Cuiabá)
+- n=51 | postId c569e892-9bbe-471a-a8e1-0ec6ff60e974 | v2_051... | 2026-12-29 11:45 (Cuiabá)
+- n=52 | postId ae93335c-b129-4ec7-9524-bf4edd513161 | v2_052... | 2026-12-30 11:45 (Cuiabá)
+- n=53 | postId aad8343a-0fb6-416b-b60d-72cae41ce437 | v2_053... | 2026-12-31 11:45 (Cuiabá)
+- n=54 | postId e7716937-2ba3-4510-ae54-37084d0c231f | v2_054... | 2027-01-01 11:45 (Cuiabá)
+- n=55 | postId 7644a36b-86f6-462f-9197-950ac9a469e9 | v2_055... | 2027-01-02 11:45 (Cuiabá)
+- n=56 | postId 151e777e-43a1-4b7f-8a91-dfa0099561f5 | v2_056... | 2027-01-03 11:45 (Cuiabá)
+- n=57 | postId d5ec0976-07d1-4b73-9c6c-cf3e50e7b5a3 | v2_057... | 2027-01-04 11:45 (Cuiabá)
+- n=58 | postId 6129a132-a507-4fc5-a988-56f94915ecc0 | v2_058... | 2027-01-05 11:45 (Cuiabá)
+- n=59 | postId 41f53201-71df-41b5-a36a-fa5b6a6e6db2 | v2_059... | 2027-01-06 11:45 (Cuiabá)
+- n=60 | postId 82adb9bb-8e45-4052-ba1a-5542a3b18142 | v2_060... | 2027-01-07 11:45 (Cuiabá)
+- n=61 | postId b9da6fa1-32cf-4b48-8896-e12c2f5e1335 | v2_061... | 2027-01-08 11:45 (Cuiabá)
+- n=62 | postId 6e1917f7-d592-4411-a548-c50bc3606656 | v2_062... | 2027-01-09 11:45 (Cuiabá)
+- n=63 | postId 0a0f37d3-c0ed-4d1c-895f-eabea039fdbb | v2_063... | 2027-01-10 11:45 (Cuiabá)
+- n=64 | postId b87ad0a6-ed01-4469-a03f-b334d684ddfd | v2_064... | 2027-01-11 11:45 (Cuiabá)
+- n=65 | postId 6294be45-20cd-4aba-9468-89822dede8e9 | v2_065... | 2027-01-12 11:45 (Cuiabá)
+- n=66 | postId 85cc3b41-cebf-4732-8606-599a13bdb2d9 | v2_066... | 2027-01-13 11:45 (Cuiabá)
+- n=67 | postId 6ee9f92d-feb6-4a46-b1d7-6cc8f4399bff | v2_067... | 2027-01-14 11:45 (Cuiabá)

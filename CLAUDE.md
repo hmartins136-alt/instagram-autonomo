@@ -187,24 +187,18 @@ INSTAGRAM AUTONOMO/          (no Mac)
 - É seguro se o Mac estiver desligado: a publicação não depende dele, e na próxima vez que a tarefa rodar com o Mac ligado ela move tudo o que ficou pendente.
 - No shell do Mac (`device_bash`), a pasta conectada aparece num caminho de sessão, não em `/Users/...`. Encontrar com `find / -maxdepth 4 -type d -name "INSTAGRAM AUTONOMO" 2>/dev/null`. Se o vidIQ der erro, não tentar de novo, não mover o arquivo e avisar o Helton com a mensagem de erro.
 
-## Campanha atual: cortes do podcast Bora Produzir (desde 19/12/2026)
+## Campanha atual: cortes do podcast Bora Produzir (versão v3, desde 24/12/2026)
 
-- 20 cortes da entrevista do Helton no quadro Bora Produzir (Pedro Neto, TV Mato Grosso, programa Bora MT), numerados de `048` a `067` em `fila/`, com temas intercalados (casamento, posicionamento, história de vida, equipamento). Legendas aprovadas pelo Helton em 19/12/2026, já nos `.txt` com `APROVADO`.
-- **Instagram: mesmo ritmo de sempre, 3 Reels de teste por dia** (8h56, 11h45 e 17h45). O Helton confirmou em 19/12/2026 que mantém as 3 tarefas agendadas como estão. Com 20 cortes na fila, a campanha dura cerca de 7 dias no Instagram.
-- Antes dos cortes do podcast ainda saem os 2 últimos do dress preview (`046` e `047`), um por dia.
-- Originais no Mac: `INSTAGRAM AUTONOMO/PODCAST/CORTES/` (nomes "Reel NN - título.mp4"). **Não estão no `mapa_mac.tsv` de propósito**: a tarefa que organiza a pasta do Mac não deve movê-los; se um arquivo do log não estiver no mapa, é desta campanha, só ignorar sem anotar pendência.
-- TikTok: os 20 agendados direto no vidIQ, 1 por dia às 11h45, de 19/12/2026 a 07/01/2027 (lista em `tiktok_agenda.md`). Configuração do Helton: público, comentários liberados, música confirmada, sem selo de IA.
-- YouTube Shorts: fila estendida com n=48 a 67 em `youtube_fila.json`, **1 por dia às 11h45 a partir de 26/12/2026** (depois que a fila do dress preview acaba em 25/12). A tarefa diária das 7h10 continua agendando até 2 itens por execução; como os `publicar_em` do podcast são 1 por dia, a publicação sai 1 por dia mesmo que o envio adiante dias.
-- Threads: conta `souheltonmartins` conectada no vidIQ em 19/12/2026 (`platformAccountId` `30726002926987630`). Os 20 cortes agendados direto no vidIQ, 1 por dia às 11h45, de 20/12/2026 a 08/01/2027, com o texto da legenda sem hashtags (limite de 500 caracteres) e um topicTag por post. Lista em `threads_agenda.md`. Para conferir: `vidiq_social_post_list` com platforms ["THREADS"].
-- Crédito em todas as legendas: "Do papo com Pedro Neto no quadro Bora Produzir, programa Bora MT."
-
-## Cortes do podcast refeitos (24/12/2026)
-
-- Os 20 cortes antigos (048 a 067) tinham a voz fora de sincronia com o vídeo. O Helton mandou o podcast inteiro (`POD ELTIN.mp4`, 4K, no Mac em `Downloads/podcast/`) e os cortes foram refeitos a partir dele, com vídeo e áudio cortados juntos, os mesmos trechos e as mesmas pausas tiradas dos antigos, legenda no padrão Magic Lab (Montserrat na linha do peito). O Helton aprovou o padrão em 24/12/2026.
-- Na fila eles se chamam `v2_048_...mp4` a `v2_067_...mp4`, com as mesmas legendas aprovadas. Os antigos 061 a 067 saíram da fila sem ser publicados.
-- Instagram: os 13 Reels de teste antigos (048 a 060) ficam no ar, por escolha do Helton. Os 20 novos saem na ordem, 3 por dia, a partir de 26/12/2026 às 8h56.
-- TikTok e Threads: os antigos já publicados (TikTok 048 a 052, Threads 048 a 051) devem ser apagados; os 20 novos saem 1 por dia às 11h45, de 26/12/2026 a 14/01/2027.
-- YouTube: os podcasts nunca tinham ido ao ar; a fila (`youtube_fila.json`) usa os vídeos novos: 048 em 26/12 às 17h45 (o 047 do dress preview fica às 11h45) e 049 a 067 de 27/12 a 14/01, 1 por dia às 11h45.
+- Entrevista do Helton no quadro Bora Produzir (Pedro Neto, TV Mato Grosso, programa Bora MT). Crédito em todas as legendas: "Do papo com Pedro Neto no quadro Bora Produzir, programa Bora MT."
+- Histórico: os 20 primeiros cortes (048 a 067, de 19/12) tinham a voz fora de sincronia. Em 24/12/2026 tudo foi refeito a partir do podcast inteiro (`POD ELTIN.mp4`, 4K, no Mac em `Downloads/podcast/`), com vídeo e áudio cortados juntos e **sem vícios de linguagem** ("né", "então", "cara" solto, repetições), a pedido do Helton. Os 13 Reels de teste antigos (048 a 060) ficam no Instagram, por escolha dele. Os antigos do TikTok (048 a 052) e do Threads (048 a 051) foram apagados. Os v2 saíram da fila sem ir ao ar.
+- **60 cortes v3**, aprovados pelo Helton em 24/12/2026 (vídeo e legenda), em `fila/v3_001_...` a `fila/v3_060_...`, na ordem de publicação: 001 a 020 são os 20 antigos refeitos; 021 a 060 são novos, intercalando longos (~1 min), curtos (15 a 25 s), foco no Pedro e conversa entre os dois. Legendas nos `.txt` com `APROVADO`. Nomes certos: "Kaue Carvalho" e "Fares Rames".
+- Cópia organizada para o Helton e o Pedro no Mac: `Downloads/podcast/CORTES SEM VICIOS/` (5 subpastas por tipo, arquivos `pNN tema.mp4`, mais `LEGENDAS_PARA_APROVAR.txt`). O plano de cada corte (`pNN`) está em `cortes_v3.json`.
+- **Ritmo (pedido do Helton em 24/12/2026): 3 por dia no Reels de teste, no TikTok e no Threads; YouTube no máximo 2 por dia.**
+  - Instagram: as 3 tarefas de sempre (8h56, 11h45, 17h45) pegam a fila v3 em ordem, a partir de 26/12/2026 (20 dias, até 14/01/2027). A tarefa única `trig_014FcPrrEiQAzgHfixLtTWqC` religa as 3 em 26/12 às 8h.
+  - TikTok e Threads: os 60 já agendados no vidIQ, 3 por dia (9h, 11h45, 17h45), de 26/12/2026 a 14/01/2027. Lista em `tiktok_agenda.md` e `threads_agenda.md`. TikTok: público, comentários liberados, música confirmada, sem selo de IA. Threads: legenda sem a linha de hashtags.
+  - YouTube: `youtube_fila.json` n=48 a 107 = v3_001 a v3_060, 2 por dia (11h45 e 17h45), a partir de 26/12 às 17h45, até 25/01/2027. A tarefa das 7h10 envia até 2 por dia.
+- Existe outra série de cortes desse podcast no TikTok, postada às 18h com legenda "Trecho da minha participação no podcast Bora Produzir, com o Pedro Neto, da Pentagrama...". **Não é deste projeto; não mexer** (pedido do Helton em 24/12/2026).
+- Originais desta campanha não estão no `mapa_mac.tsv` de propósito: a tarefa que organiza a pasta do Mac deve ignorar os arquivos do log que não estão no mapa.
 
 ## Campanha anterior: dress preview da Dani
 

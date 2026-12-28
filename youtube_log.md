@@ -51,3 +51,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-25 07:15 (Cuiabá) | n=47 | 047_reel-aleatorio-14.mp4 | público em 2026-12-26 11:45 | https://www.youtube.com/watch?v=PQBgm4OLG9E | postId b9515f8a-cf40-4466-b02c-b65c967cd234
 - 2026-12-27 07:12 (Cuiabá) | n=48 | v3_001_p01_quem-e-o-helton.mp4 | público em 2026-12-27 17:45 | https://www.youtube.com/watch?v=iFpU84vKDkY | postId 4564d7c4-f2d3-401c-92d8-8e40bc655079
 - 2026-12-27 07:12 (Cuiabá) | n=49 | v3_002_p02_leitura-da-noiva.mp4 | público em 2026-12-27 11:45 | https://www.youtube.com/watch?v=5GmrE53LIoA | postId cafe23a0-2423-4fff-83a6-baaac9b04f67
+- 2026-12-28 07:15 (Cuiabá) | n=50 | v3_003_p03_o-querer.mp4 | público em 2026-12-28 11:45 | https://www.youtube.com/watch?v=5guHeDWu7uY | postId 34a1d94f-b7b9-43fc-91be-90bf740a1b1f
+- 2026-12-28 07:15 (Cuiabá) | n=51 | v3_004_p04_nao-e-sobre-voce.mp4 | público em 2026-12-28 17:45 | https://www.youtube.com/watch?v=g5Q-spIDRag | postId 4e168510-1cb2-447d-ad2f-eb8c408fe1c7

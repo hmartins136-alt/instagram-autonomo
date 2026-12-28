@@ -67,6 +67,15 @@ O link raw do GitHub funciona porque o repositório é **público**. Se um dia e
 
 ### 3. Publicar o Reel de teste
 
+**Atualização de 28/12/2026: a ferramenta `vidiq_instagram_publish_reel` não existe mais no vidIQ.** Use este caminho (testado em 28/12, 9 Reels de teste publicados):
+1. `vidiq_social_post_draft_create` com `media: [{"type":"video","id": <uploadId do vidiq_video_upload>}]`, `text` = legenda aprovada, e um destino `{"platform":"INSTAGRAM","platformAccountId":"30506241475645031","trialParams":{"graduationStrategy":"SS_PERFORMANCE"},"isAiGenerated":false}`.
+2. `vidiq_social_post_publish` com o `postId` e a `revision` do rascunho (a aprovação é o `APROVADO` do `.txt`).
+3. `vidiq_social_post_status` com o `postId` a cada 10 a 30 segundos até `status: completed`. O `postUrl` é o permalink e o `platformPostId` é o `mediaId`.
+4. Em caso de erro, não tentar de novo e não criar outro rascunho. Avisar o Helton.
+5. Se `vidiq_social_account_list` mostrar o Instagram com `canPublish: false`, parar e avisar o Helton para reconectar (aconteceu de 26 a 28/12; a fila ficou parada esses dias).
+
+Roteiro antigo, só como referência:
+
 1. `vidiq_instagram_publish_reel` com:
    - `platformAccountId: "30506241475645031"`
    - `videoUrl`: o `videoUrl` do passo anterior (não o link do GitHub)

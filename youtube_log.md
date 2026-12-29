@@ -53,3 +53,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-27 07:12 (Cuiabá) | n=49 | v3_002_p02_leitura-da-noiva.mp4 | público em 2026-12-27 11:45 | https://www.youtube.com/watch?v=5GmrE53LIoA | postId cafe23a0-2423-4fff-83a6-baaac9b04f67
 - 2026-12-28 07:15 (Cuiabá) | n=50 | v3_003_p03_o-querer.mp4 | público em 2026-12-28 11:45 | https://www.youtube.com/watch?v=5guHeDWu7uY | postId 34a1d94f-b7b9-43fc-91be-90bf740a1b1f
 - 2026-12-28 07:15 (Cuiabá) | n=51 | v3_004_p04_nao-e-sobre-voce.mp4 | público em 2026-12-28 17:45 | https://www.youtube.com/watch?v=g5Q-spIDRag | postId 4e168510-1cb2-447d-ad2f-eb8c408fe1c7
+- 2026-12-29 07:12 (Cuiabá) | n=52 | v3_005_p05_portao-da-escola.mp4 | público em 2026-12-29 17:45 | https://www.youtube.com/watch?v=7t9GZGosggs | postId fc9c5b98-df4e-4e09-bfec-8d6b1fdb0b01
+- 2026-12-29 07:12 (Cuiabá) | n=53 | v3_006_p06_quem-tem-dois-tem-um.mp4 | público em 2026-12-29 11:45 | https://www.youtube.com/watch?v=pyNRgziWxMU | postId 23a0df9f-ebe2-4e5f-9d7c-846922800bfa

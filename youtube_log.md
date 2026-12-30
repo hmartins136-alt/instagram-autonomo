@@ -55,3 +55,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-28 07:15 (Cuiabá) | n=51 | v3_004_p04_nao-e-sobre-voce.mp4 | público em 2026-12-28 17:45 | https://www.youtube.com/watch?v=g5Q-spIDRag | postId 4e168510-1cb2-447d-ad2f-eb8c408fe1c7
 - 2026-12-29 07:12 (Cuiabá) | n=52 | v3_005_p05_portao-da-escola.mp4 | público em 2026-12-29 17:45 | https://www.youtube.com/watch?v=7t9GZGosggs | postId fc9c5b98-df4e-4e09-bfec-8d6b1fdb0b01
 - 2026-12-29 07:12 (Cuiabá) | n=53 | v3_006_p06_quem-tem-dois-tem-um.mp4 | público em 2026-12-29 11:45 | https://www.youtube.com/watch?v=pyNRgziWxMU | postId 23a0df9f-ebe2-4e5f-9d7c-846922800bfa
+- 2026-12-30 07:12 (Cuiabá) | n=54 | v3_007_p07_nivel-de-consciencia.mp4 | público em 2026-12-30 17:45 | https://www.youtube.com/watch?v=dR-q9fCf1tI | postId 47f7a846-b43a-4173-a388-da2bf20c91f1
+- 2026-12-30 07:12 (Cuiabá) | n=55 | v3_008_p08_medo-parede-de-papel.mp4 | público em 2026-12-30 11:45 | https://www.youtube.com/watch?v=gSPbZn21aKE | postId b17a1806-a211-49ef-8252-08332fbf8a59

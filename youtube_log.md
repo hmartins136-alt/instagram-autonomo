@@ -57,3 +57,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-29 07:12 (Cuiabá) | n=53 | v3_006_p06_quem-tem-dois-tem-um.mp4 | público em 2026-12-29 11:45 | https://www.youtube.com/watch?v=pyNRgziWxMU | postId 23a0df9f-ebe2-4e5f-9d7c-846922800bfa
 - 2026-12-30 07:12 (Cuiabá) | n=54 | v3_007_p07_nivel-de-consciencia.mp4 | público em 2026-12-30 17:45 | https://www.youtube.com/watch?v=dR-q9fCf1tI | postId 47f7a846-b43a-4173-a388-da2bf20c91f1
 - 2026-12-30 07:12 (Cuiabá) | n=55 | v3_008_p08_medo-parede-de-papel.mp4 | público em 2026-12-30 11:45 | https://www.youtube.com/watch?v=gSPbZn21aKE | postId b17a1806-a211-49ef-8252-08332fbf8a59
+- 2026-12-31 07:12 (Cuiabá) | n=56 | v3_009_p09_leitura-nao-adivinhacao.mp4 | público em 2026-12-31 17:45 | https://www.youtube.com/watch?v=cWIYyiwfhtg | postId 045a2557-a558-4165-8e2a-8ff0adf6d9a0
+- 2026-12-31 07:12 (Cuiabá) | n=57 | v3_010_p10_camera-parcelada.mp4 | público em 2026-12-31 11:45 | https://www.youtube.com/watch?v=1nN-gjl1avI | postId 6bbadc9a-16b9-49aa-ba7c-0b6a280726c8

@@ -61,3 +61,5 @@ Cada linha = um Short enviado ao YouTube pelo vidIQ (sobe privado e fica públic
 - 2026-12-31 07:12 (Cuiabá) | n=57 | v3_010_p10_camera-parcelada.mp4 | público em 2026-12-31 11:45 | https://www.youtube.com/watch?v=1nN-gjl1avI | postId 6bbadc9a-16b9-49aa-ba7c-0b6a280726c8
 - 2027-01-01 07:12 (Cuiabá) | n=58 | v3_011_p11_rompi-aos-31.mp4 | público em 2027-01-01 17:45 | https://www.youtube.com/watch?v=Py0yHZk-CR0 | postId c27f713e-e436-4e1c-9adc-95fbce064e0f
 - 2027-01-01 07:12 (Cuiabá) | n=59 | v3_012_p12_preco-e-valor.mp4 | público em 2027-01-01 11:45 | https://www.youtube.com/watch?v=XUZewRFB5b8 | postId cf22778a-6aff-4325-a3fe-9e3f4c7e88b2
+- 2027-01-02 07:12 (Cuiabá) | n=60 | v3_013_p13_pagando-curso.mp4 | público em 2027-01-02 17:45 | https://www.youtube.com/watch?v=Vh1TLf4uJtw | postId 9f5611aa-b7fc-4c87-afb9-c8d6a7d22c35
+- 2027-01-02 07:12 (Cuiabá) | n=61 | v3_014_p14_a-esposa-acreditou.mp4 | público em 2027-01-02 11:45 | https://www.youtube.com/watch?v=PUKLisW3kJU | postId 717a38ca-4a58-4bd3-a613-a9d35f11832d
